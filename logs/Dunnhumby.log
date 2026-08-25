@@ -1,0 +1,87 @@
+Namespace(gpu='0', seed=2025, dataset='Dunnhumby', data_aug=0, batch_size=128, dim=32, lr=0.001, l2=0.0001, epochs=200, patience=10, evalEpoch=1, isPretrain=0, opt='Adam', isTrain=1, isTensorboard=0, decay=0.4, ce_m=1.0, ce_n=1.0, testOrder=1, loss_ce_weight=1.0, loss_cl_weight=1.0, loss_diff_item_weight=1.0, loss_diff_basket_weight=1.0, loss_HSIC_weight=10000.0, min_items_per_basket=1, min_baskets_per_user=4, num_heads=8, schedule_sampler_name='lossaware', num_timesteps=20, diffusion_steps_basket=128, noise_schedule_basket='trunc_lin', lambda_uncertainty=0.001, dropout_diff=0.0, dropout_item=0.3, dropout_basket=0.0, num_blocks=8, rescale_timesteps=True, ctx_basket=5, if_basket_anisotropic_noise=0, h1=64, h2=16, diffusion_steps_item=64, noise_schedule_item='trunc_lin', if_item_anisotropic_noise=0, k_sigma=0.05, device=device(type='cuda', index=0))
+num_users_removed   0
+num_valid_users   5627
+num_items   8312
+start training
+start evaluation
+time: 17.7, loss_total: 5679.527, loss_ce: 51.391, loss_diff_item: 2161.132, loss_HSIC: 10.907, loss_diff_basket: 3456.098
+epoch 1    recall@5=0.176308, recall@10=0.248406, recall@20=0.332070, recall@40=0.433949, ndcg@5=0.190945, ndcg@10=0.209100, ndcg@20=0.234598, ndcg@40=0.264174, [205.9 s]
+***Best epoch 1: recall@5=0.176308, recall@10=0.248406, recall@20=0.332070, recall@40=0.433949, ndcg@5=0.190945, ndcg@10=0.209100, ndcg@20=0.234598, ndcg@40=0.264174
+Save best model to saved-model/Dunnhumby/gpu-0/tmp.pt
+start evaluation
+time: 17.3, loss_total: 604.151, loss_ce: 38.525, loss_diff_item: 52.708, loss_HSIC: 0.227, loss_diff_basket: 512.691
+epoch 2    recall@5=0.177148, recall@10=0.249872, recall@20=0.334668, recall@40=0.436411, ndcg@5=0.190614, ndcg@10=0.209307, ndcg@20=0.234927, ndcg@40=0.264687, [205.2 s]
+***Best epoch 2: recall@5=0.177148, recall@10=0.249872, recall@20=0.334668, recall@40=0.436411, ndcg@5=0.190614, ndcg@10=0.209307, ndcg@20=0.234927, ndcg@40=0.264687
+Save best model to saved-model/Dunnhumby/gpu-0/tmp.pt
+start evaluation
+time: 17.2, loss_total: 216.767, loss_ce: 37.333, loss_diff_item: 38.878, loss_HSIC: 0.094, loss_diff_basket: 140.462
+epoch 3    recall@5=0.178029, recall@10=0.250945, recall@20=0.333376, recall@40=0.434265, ndcg@5=0.191411, ndcg@10=0.210161, ndcg@20=0.235147, ndcg@40=0.264658, [206.2 s]
+***Best epoch 3: recall@5=0.178029, recall@10=0.250945, recall@20=0.333376, recall@40=0.434265, ndcg@5=0.191411, ndcg@10=0.210161, ndcg@20=0.235147, ndcg@40=0.264658
+Save best model to saved-model/Dunnhumby/gpu-0/tmp.pt
+start evaluation
+time: 17.4, loss_total: 154.242, loss_ce: 36.830, loss_diff_item: 38.364, loss_HSIC: 0.064, loss_diff_basket: 78.985
+epoch 4    recall@5=0.178167, recall@10=0.251252, recall@20=0.333683, recall@40=0.436099, ndcg@5=0.191743, ndcg@10=0.210592, ndcg@20=0.235549, ndcg@40=0.265312, [205.7 s]
+***Best epoch 4: recall@5=0.178167, recall@10=0.251252, recall@20=0.333683, recall@40=0.436099, ndcg@5=0.191743, ndcg@10=0.210592, ndcg@20=0.235549, ndcg@40=0.265312
+Save best model to saved-model/Dunnhumby/gpu-0/tmp.pt
+start evaluation
+time: 17.5, loss_total: 132.423, loss_ce: 36.408, loss_diff_item: 37.958, loss_HSIC: 0.051, loss_diff_basket: 58.007
+epoch 5    recall@5=0.177874, recall@10=0.250947, recall@20=0.333729, recall@40=0.435574, ndcg@5=0.191431, ndcg@10=0.210217, ndcg@20=0.235177, ndcg@40=0.264976, [206.4 s]
+start evaluation
+time: 17.5, loss_total: 122.026, loss_ce: 36.079, loss_diff_item: 37.420, loss_HSIC: 0.045, loss_diff_basket: 48.482
+epoch 6    recall@5=0.177463, recall@10=0.250225, recall@20=0.334666, recall@40=0.435197, ndcg@5=0.191533, ndcg@10=0.210218, ndcg@20=0.235790, ndcg@40=0.265117, [205.8 s]
+start evaluation
+time: 17.8, loss_total: 116.317, loss_ce: 35.805, loss_diff_item: 36.982, loss_HSIC: 0.043, loss_diff_basket: 43.486
+epoch 7    recall@5=0.177680, recall@10=0.250405, recall@20=0.334203, recall@40=0.434305, ndcg@5=0.191216, ndcg@10=0.209951, ndcg@20=0.235418, ndcg@40=0.264629, [205.4 s]
+start evaluation
+time: 17.4, loss_total: 112.933, loss_ce: 35.570, loss_diff_item: 36.667, loss_HSIC: 0.059, loss_diff_basket: 40.636
+epoch 8    recall@5=0.176814, recall@10=0.250270, recall@20=0.335128, recall@40=0.434710, ndcg@5=0.190938, ndcg@10=0.209802, ndcg@20=0.235573, ndcg@40=0.264608, [205.2 s]
+start evaluation
+time: 18.4, loss_total: 110.640, loss_ce: 35.354, loss_diff_item: 36.291, loss_HSIC: 0.071, loss_diff_basket: 38.924
+epoch 9    recall@5=0.176691, recall@10=0.250177, recall@20=0.334472, recall@40=0.433599, ndcg@5=0.191145, ndcg@10=0.209953, ndcg@20=0.235490, ndcg@40=0.264441, [205.5 s]
+start evaluation
+time: 17.0, loss_total: 108.958, loss_ce: 35.172, loss_diff_item: 35.842, loss_HSIC: 0.082, loss_diff_basket: 37.863
+epoch 10    recall@5=0.177655, recall@10=0.250821, recall@20=0.334621, recall@40=0.433126, ndcg@5=0.191557, ndcg@10=0.210463, ndcg@20=0.235929, ndcg@40=0.264632, [205.5 s]
+start evaluation
+time: 17.3, loss_total: 107.685, loss_ce: 34.969, loss_diff_item: 35.504, loss_HSIC: 0.094, loss_diff_basket: 37.117
+epoch 11    recall@5=0.176480, recall@10=0.251073, recall@20=0.334614, recall@40=0.432711, ndcg@5=0.190764, ndcg@10=0.210439, ndcg@20=0.235672, ndcg@40=0.264253, [205.6 s]
+start evaluation
+time: 17.2, loss_total: 106.375, loss_ce: 34.756, loss_diff_item: 34.805, loss_HSIC: 0.099, loss_diff_basket: 36.715
+epoch 12    recall@5=0.177533, recall@10=0.251841, recall@20=0.334899, recall@40=0.434195, ndcg@5=0.191535, ndcg@10=0.210916, ndcg@20=0.236026, ndcg@40=0.264945, [205.6 s]
+***Best epoch 12: recall@5=0.177533, recall@10=0.251841, recall@20=0.334899, recall@40=0.434195, ndcg@5=0.191535, ndcg@10=0.210916, ndcg@20=0.236026, ndcg@40=0.264945
+Save best model to saved-model/Dunnhumby/gpu-0/tmp.pt
+start evaluation
+time: 17.3, loss_total: 105.991, loss_ce: 34.840, loss_diff_item: 34.616, loss_HSIC: 0.079, loss_diff_basket: 36.456
+epoch 13    recall@5=0.177656, recall@10=0.251363, recall@20=0.334697, recall@40=0.433283, ndcg@5=0.191654, ndcg@10=0.210786, ndcg@20=0.236004, ndcg@40=0.264749, [206.0 s]
+start evaluation
+time: 17.7, loss_total: 105.401, loss_ce: 34.689, loss_diff_item: 34.432, loss_HSIC: 0.111, loss_diff_basket: 36.169
+epoch 14    recall@5=0.177238, recall@10=0.250625, recall@20=0.335026, recall@40=0.433204, ndcg@5=0.191316, ndcg@10=0.210352, ndcg@20=0.235956, ndcg@40=0.264492, [205.8 s]
+start evaluation
+time: 17.6, loss_total: 105.017, loss_ce: 34.577, loss_diff_item: 34.329, loss_HSIC: 0.120, loss_diff_basket: 35.992
+epoch 15    recall@5=0.177280, recall@10=0.250823, recall@20=0.334383, recall@40=0.432715, ndcg@5=0.191348, ndcg@10=0.210491, ndcg@20=0.235804, ndcg@40=0.264388, [205.6 s]
+start evaluation
+time: 17.0, loss_total: 104.718, loss_ce: 34.479, loss_diff_item: 34.247, loss_HSIC: 0.133, loss_diff_basket: 35.859
+epoch 16    recall@5=0.176778, recall@10=0.251158, recall@20=0.334510, recall@40=0.432466, ndcg@5=0.191067, ndcg@10=0.210521, ndcg@20=0.235685, ndcg@40=0.264215, [204.9 s]
+start evaluation
+time: 17.5, loss_total: 104.426, loss_ce: 34.386, loss_diff_item: 34.161, loss_HSIC: 0.145, loss_diff_basket: 35.734
+epoch 17    recall@5=0.176912, recall@10=0.251346, recall@20=0.334110, recall@40=0.431237, ndcg@5=0.191065, ndcg@10=0.210460, ndcg@20=0.235392, ndcg@40=0.263785, [205.8 s]
+start evaluation
+time: 17.3, loss_total: 104.185, loss_ce: 34.262, loss_diff_item: 34.120, loss_HSIC: 0.179, loss_diff_basket: 35.625
+epoch 18    recall@5=0.176151, recall@10=0.251582, recall@20=0.333049, recall@40=0.430596, ndcg@5=0.190581, ndcg@10=0.210418, ndcg@20=0.234948, ndcg@40=0.263372, [205.7 s]
+start evaluation
+time: 17.9, loss_total: 104.050, loss_ce: 34.187, loss_diff_item: 34.164, loss_HSIC: 0.217, loss_diff_basket: 35.482
+epoch 19    recall@5=0.175334, recall@10=0.251425, recall@20=0.332098, recall@40=0.428210, ndcg@5=0.190252, ndcg@10=0.210285, ndcg@20=0.234421, ndcg@40=0.262430, [206.3 s]
+start evaluation
+time: 17.6, loss_total: 103.701, loss_ce: 34.057, loss_diff_item: 34.029, loss_HSIC: 0.308, loss_diff_basket: 35.307
+epoch 20    recall@5=0.174451, recall@10=0.249205, recall@20=0.330434, recall@40=0.422099, ndcg@5=0.189858, ndcg@10=0.209297, ndcg@20=0.233663, ndcg@40=0.260425, [205.9 s]
+start evaluation
+time: 17.6, loss_total: 103.400, loss_ce: 33.918, loss_diff_item: 33.963, loss_HSIC: 0.406, loss_diff_basket: 35.112
+epoch 21    recall@5=0.174048, recall@10=0.248313, recall@20=0.328278, recall@40=0.413126, ndcg@5=0.189482, ndcg@10=0.208533, ndcg@20=0.232634, ndcg@40=0.257496, [205.5 s]
+start evaluation
+time: 18.2, loss_total: 102.676, loss_ce: 33.727, loss_diff_item: 33.941, loss_HSIC: 0.227, loss_diff_basket: 34.780
+epoch 22    recall@5=0.171536, recall@10=0.235763, recall@20=0.302493, recall@40=0.347412, ndcg@5=0.186709, ndcg@10=0.201697, ndcg@20=0.221378, ndcg@40=0.234694, [205.9 s]
+Early stopping at epoch 22, patience 10
+
+Best epoch 12: recall@5=0.177533, recall@10=0.251841, recall@20=0.334899, recall@40=0.434195, ndcg@5=0.191535, ndcg@10=0.210916, ndcg@20=0.236026, ndcg@40=0.264945
+
+---------------------testing---------------------
+recall@5=0.177595, recall@10=0.251924, recall@20=0.334970, recall@40=0.434294, ndcg@5=0.191537, ndcg@10=0.210978, ndcg@20=0.236051, ndcg@40=0.264970, [204.8 s]
